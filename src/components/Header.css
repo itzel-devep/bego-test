@@ -1,0 +1,49 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 20px;
+  background-color: var(--bg-primary);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  transition: background-color 0.2s;
+}
+
+.header-btn:hover {
+  background-color: var(--bg-card);
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.notification-icon {
+  color: var(--color-accent);
+  font-size: 1.3rem;
+  position: relative;
+}
+
+.notification-icon-img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.back-icon-img {
+  width: 10px;
+  height: 18px;
+  object-fit: contain;
+}

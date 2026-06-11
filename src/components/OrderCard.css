@@ -1,0 +1,260 @@
+.order-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-number-label {
+  font-size: 17.3px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-left: 4px;
+}
+
+.order-label-text {
+  color: #969798;
+  font-size: 17.6px;
+}
+
+.order-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: background-color 0.2s;
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px dashed var(--border-color);
+  padding-bottom: 12px;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.card-header-icon {
+  object-fit: contain;
+}
+
+.card-header-icon.fcl {
+  width: 26.53px;
+  height: 14.62px;
+}
+
+.card-header-icon.ftl {
+  width: 39.36px;
+  height: 11.83px;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.4px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.status-dot.in-transit {
+  background-color: var(--status-in-transit);
+}
+
+.status-dot.assigned {
+  background-color: var(--status-assigned);
+}
+
+.status-dot.completed {
+  background-color: var(--status-completed);
+}
+
+.route-timeline {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-left: 28px;
+  gap: 16px;
+}
+
+.route-step:first-child::after {
+  content: '';
+  position: absolute;
+  left: -21px;
+  top: 25px;
+  width: 1.5px;
+  height: 52px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%);
+  z-index: 1;
+}
+
+.route-step {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+}
+
+.route-icon-img {
+  position: absolute;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.route-icon-img.pickup-img {
+  width: 26.58px;
+  height: 17.68px;
+  left: -34.29px;
+  top: 5px;
+}
+
+.route-icon-img.dropoff-img {
+  width: 13.75px;
+  height: 17.5px;
+  left: -27.87px;
+  top: 5px;
+}
+
+.route-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 70%;
+}
+
+.route-label {
+  font-size: 7.9px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.route-city {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.route-address {
+  font-size: 12.6px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.route-time-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  gap: 2px;
+}
+
+.route-date {
+  font-size: 10.3px;
+  color: var(--text-secondary);
+}
+
+.route-time {
+  font-size: 12.2px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Card Footer */
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.timer-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.timer-text {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.timer-countdown {
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: #000000;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent-hover);
+}
+
+.btn-primary:disabled {
+  background-color: var(--text-muted);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+.btn-navigate {
+  background-color: #22c55e;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.resume-icon-img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  margin-left: 2px;
+  filter: brightness(0);
+}
+
+.spinner-mini {
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  border-top-color: #000000;
+  animation: spin-mini 0.8s linear infinite;
+  display: inline-block;
+  margin-left: 6px;
+}
+
+@keyframes spin-mini {
+  to { transform: rotate(360deg); }
+}
